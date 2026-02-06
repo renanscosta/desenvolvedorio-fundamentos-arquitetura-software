@@ -1,0 +1,20 @@
+﻿using DesignPatterns.Behavorial.Command.Desafio.Client;
+using DesignPatterns.Behavorial.Command.ExemploRestaurante.Client;
+using DesignPatterns.Behavorial.Strategy;
+using DesignPatterns.Creational.AbstractFactory.Payment.Abstracts;
+using DesignPatterns.Creational.AbstractFactory.Payment.Interfaces;
+using DesignPatterns.Creational.FactoryMethod.BancoDeDados;
+using DesignPatterns.Creational.Singleton;
+using DesignPatterns.Structural.Adapter;
+using DesignPatterns.Structural.Composite;
+using DesignPatterns.Structural.Facade;
+
+//ClientePaymentInterface.Execute();
+//ClientePaymentAbstract.Execute();
+//ExecutorFactoryMethodBD.Execute();
+//ExecutorSingleton.Execute();
+//ExecutorSingleton.ExecuteWithDI();
+//await ExecutorAdapter.Execute();
+//await ExecutorFacade.Execute();
+//ClientComposite.Execute();
+ExecutorStrategy.Execute();

@@ -1,0 +1,47 @@
+# Build artifacts
+bin/
+obj/
+*.user
+*.rsuser
+*.suo
+*.cache
+*.ide
+*.userprefs
+*.opendb
+
+# Logs and diagnostic files
+*.log
+*.svclog
+*.pdb
+TestResult*/
+*.coverage
+*.coveragexml
+*.tmp
+*.nupkg
+
+# Visual Studio specific
+.vs/
+.vscode/
+*.dbmdl
+
+# Rider specific
+.idea/
+*.sln.iml
+
+# NuGet
+packages/
+.nuget/
+
+# User secrets
+**/secrets.json
+
+# ASP.NET Core
+appsettings.Development.json
+appsettings.Local.json
+
+# Dotnet tools
+.dotnet/
+
+# Others
+*.DS_Store
+Thumbs.db
